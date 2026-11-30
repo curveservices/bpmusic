@@ -6,20 +6,6 @@ import e4 from "./assets/images/e4.jpg";
 export const events = [
   {
     id: 1,
-    eyebrow: "Private Event",
-    title: "Ryarsh Village Hall",
-    location: "Birling Road, Ryarsh",
-    p: "Celebrating a 40th Birthday",
-    ticket: "private event",
-    image: e2,
-    day: "Saturday",
-    date: "28",
-    month: "November",
-    year: 2026,
-    time: "8:00pm",
-  },
-  {
-    id: 2,
     eyebrow: "Christmas Concert",
     title: "Wouldham Christmas",
     location: "All Saints Church, Wouldham",
@@ -33,7 +19,7 @@ export const events = [
     time: "7:00pm",
   },
   {
-    id: 3,
+    id: 2,
     eyebrow: "Christmas Concert",
     title: "Chritmas at All Saints",
     location: "All Saints Church",
@@ -47,7 +33,7 @@ export const events = [
     time: "7:00pm",
   },
   {
-    id: 4,
+    id: 3,
     eyebrow: "Mainly Sax",
     title: "It's a wonderful Life",
     location: "showcase cinema Bluewater",
@@ -61,7 +47,7 @@ export const events = [
     time: "6:00pm",
   },
   {
-    id: 5,
+    id: 4,
     eyebrow: "Christmas Fayre",
     title: "Castle Hill Amphitheatre",
     location: "Village Green, Ebbsfleet Valley, Swanscombe",
