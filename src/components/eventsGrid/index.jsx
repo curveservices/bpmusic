@@ -1,8 +1,8 @@
-import { events } from "../../eventsData";
+import { getUpcomingEvents } from "../../eventsData";
 import "./index.scss";
 
 const EventsGrid = () => {
-  const eventItems = events;
+  const eventItems = getUpcomingEvents();
   return (
     <section className="events__grid" id="events">
       {/* Section heading */}

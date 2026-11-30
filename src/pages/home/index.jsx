@@ -5,7 +5,6 @@ import fan from "../../assets/images/bg_5.webp";
 import useScrollState from "../../components/scrollState";
 import LoadingSpinner from "../../components/loadingSpinner";
 import Metrics from "../../components/metrics";
-import salute from "../../assets/images/salute-40s.webp";
 import Textbox from "../../components/textBox";
 import AboutCards from "../../components/cards/aboutCards";
 import Featured from "../../components/featured";

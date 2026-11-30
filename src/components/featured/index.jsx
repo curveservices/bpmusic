@@ -1,14 +1,14 @@
 import Button from "../button";
 import quarter from "../../assets/images/quarter.webp";
-import { events } from "../../eventsData";
+import { getUpcomingEvents } from "../../eventsData";
 import "./index.scss";
 
 const Featured = () => {
-  const featuredEvent = events.slice(1, 2);
+  const featuredEvent = getUpcomingEvents().slice(0, 1);
   return (
     <div className="featured-container">
       {featuredEvent.map((event) => (
-        <>
+        <div key={event.id}>
           <img src={quarter} alt="" className="top-left quarter" />
           <img src={quarter} alt="" className="top-right quarter" />
           <img src={quarter} alt="" className="btm-left quarter" />
@@ -27,7 +27,7 @@ const Featured = () => {
               <Button text="Find out more" link={`/events/#${event.id}`} />
             </div>
           </div>
-        </>
+        </div>
       ))}
       ;
     </div>
