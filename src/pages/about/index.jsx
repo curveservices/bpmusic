@@ -5,6 +5,8 @@ import quintet from "../../assets/images/about.webp";
 import sax from "../../assets/images/mainly-sax.webp";
 import sax1 from "../../assets/images/sax1.mp4";
 import sax2 from "../../assets/images/sax2.mp4";
+import sax3 from "../../assets/images/sax3.mp4";
+import sax4 from "../../assets/images/sax4.mp4";
 import useScrollState from "../../components/scrollState";
 import LoadingSpinner from "../../components/loadingSpinner";
 import Textbox from "../../components/textBox";
@@ -152,6 +154,8 @@ const About = () => {
             <div className="sax-video">
               <LazyVideo src={sax1} controls={true} />
               <LazyVideo src={sax2} controls={true} />
+              <LazyVideo src={sax3} controls={true} />
+              <LazyVideo src={sax4} controls={true} />
             </div>
           </section>
         </FadeInSection>
