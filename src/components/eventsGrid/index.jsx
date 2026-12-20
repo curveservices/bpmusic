@@ -2,7 +2,23 @@ import { getUpcomingEvents } from "../../eventsData";
 import "./index.scss";
 
 const EventsGrid = () => {
-  const eventItems = getUpcomingEvents();
+  const eventItems = getUpcomingEvents()
+    if (!eventItems || eventItems.length === 0) {
+      return (
+        <section className="events__grid" id="events" style={{ padding: "10rem 0" }}>
+          <div className="heading">
+            <div className="h2-title">
+              <span className="divider" />
+              <h2>Upcoming Events</h2>
+              <span className="divider" />
+            </div>
+            <p className="events__empty">No upcoming events at this time. Please check back later. </p>
+          </div>
+        </section>
+      ); // Return null if there are no upcoming events
+    } else {
+      return (null);
+    }
   return (
     <section className="events__grid" id="events">
       {/* Section heading */}

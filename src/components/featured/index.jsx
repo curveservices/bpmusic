@@ -4,7 +4,10 @@ import { getUpcomingEvents } from "../../eventsData";
 import "./index.scss";
 
 const Featured = () => {
-  const featuredEvent = getUpcomingEvents().slice(0, 1);
+  const featuredEvent = getUpcomingEvents().slice(0, 1)
+    if (!featuredEvent || featuredEvent.length === 0) {
+      return null; // Return null if there are no featured events
+    }
   return (
     <div className="featured-container">
       {featuredEvent.map((event) => (
