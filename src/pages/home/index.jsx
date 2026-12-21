@@ -12,6 +12,7 @@ import EventCards from "../../components/cards/eventCards";
 import Repertoire from "../../components/repertoire";
 import GalleryPreview from "../../components/galleryPreview";
 import CTA from "../../components/cta";
+import Testimonial from "../../components/testimonials/index.jsx";
 import HeroVideo from "../../components/heroVideo";
 import Helmet from "../../components/helmet/index.jsx";
 import "./index.scss";
@@ -123,6 +124,9 @@ const Home = () => {
           <section className="fourth-section">
             <GalleryPreview />
           </section>
+        </FadeInSection>
+        <FadeInSection>
+          <Testimonial />
         </FadeInSection>
         <CTA />
       </div>
