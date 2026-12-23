@@ -13,20 +13,8 @@
     margin: 0 auto;
   }
 
-  &__header {
-    max-width: 780px;
-    margin: 0 auto 3rem;
-    text-align: center;
-  }
-
   .header {
-    position: relative;
-    display: flex;
-    flex-direction: column;
-    text-align: center;
-    & h2 {
-      font-size: clamp(2.4rem, 5.5vw, 4.5rem);
-    }
+   
   }
 
   &__carousel {

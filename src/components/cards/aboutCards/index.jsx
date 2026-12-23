@@ -44,10 +44,14 @@ const AboutCards = ({ items, mainTitle, link }) => {
 
   return (
     <div className="about-container">
-      <div className="h2-title">
-        <span className="divider"></span>
-        <h2>{mainTitle}</h2>
-        <span className="divider"></span>
+      <div className="heading">
+        <div className="h2-title">
+          <span className="divider" />
+
+          <h2>{mainTitle}</h2>
+
+          <span className="divider" />
+        </div>
       </div>
       <div className="about-card-container">
         {data.map((card, i) => (

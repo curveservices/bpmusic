@@ -115,16 +115,15 @@ export default function Testimonials() {
   return (
     <>
       <section className="testimonials" aria-labelledby="testimonials-heading">
-
         <div className="testimonials__inner">
-          <div className="header">
-            <span className="eyebrow">
-              What they say
-            </span>
+          <div className="heading">
+            <div className="h2-title">
+              <span className="divider" />
 
-            <h2 id="testimonials-heading">
-              Customer Testimaonials
-            </h2>
+              <h2>Customer Testimonials</h2>
+
+              <span className="divider" />
+            </div>
           </div>
 
           <div className="testimonials__carousel">
